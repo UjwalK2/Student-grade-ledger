@@ -1,0 +1,9 @@
+# Format: roll_no|name|MATH101 PHYS101 ELEC101 CS101 MECH101
+101|Aarav Sharma|92 88 85 96 90
+102|Ananya Iyer|78 82 74 89 80
+103|Rohan Kulkarni|65 59 62 71 68
+104|Meera Krishnan|94 91 89 95 93
+105|Kabir Malhotra|54 36 61 58 64
+106|Sneha Patel|84 79 88 91 85
+107|Vikram Joshi|45 48 42 51 46
+108|Priya Nair|72 69 75 81 74
